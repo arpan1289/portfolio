@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arpan Pathak | Portfolio</title>
+    <meta name="description" content="Portfolio of Arpan Pathak — B.Tech Computer Science student, ML enthusiast, hackathon winner, and full-stack developer.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Particle canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">
+            <span class="logo-bracket">&lt;</span>AP<span class="logo-bracket">/&gt;</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+            <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+            <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+            <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+            <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting reveal-up">Hello, I'm</p>
+                <h1 class="hero-name reveal-up" style="animation-delay:.1s">Arpan Pathak</h1>
+                <div class="hero-role reveal-up" style="animation-delay:.2s">
+                    <span class="typed-prefix">I'm a </span>
+                    <span class="typed-text" id="typedText"></span>
+                    <span class="typed-cursor">|</span>
+                </div>
+                <p class="hero-desc reveal-up" style="animation-delay:.3s">
+                    Engineering student dedicated to continuous learning and self-improvement, always eager to explore new concepts and technologies. Skilled in problem-solving, teamwork, and technical proficiency.
+                </p>
+                <div class="hero-cta reveal-up" style="animation-delay:.4s">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Get In Touch</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+                <div class="hero-socials reveal-up" style="animation-delay:.5s">
+                    <a href="mailto:pathakarpan1289@gmail.com" class="social-link" title="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/arpanpathak0001/" target="_blank" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/arpan1289" target="_blank" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="tel:+918617603710" class="social-link" title="Phone"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual reveal-up" style="animation-delay:.3s">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-ring"></div>
+                    <div class="hero-image-ring ring-2"></div>
+                    <div class="hero-image-container">
+                        <img src="profile.jpg" alt="Arpan Pathak" class="hero-image" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'hero-avatar\'><span>AP</span></div>'">
+                    </div>
+                </div>
+                <div class="floating-badge badge-1">
+                    <i class="fas fa-trophy"></i>
+                    <span>Hackathon Winner</span>
+                </div>
+                <div class="floating-badge badge-2">
+                    <i class="fas fa-code"></i>
+                    <span>Full Stack Dev</span>
+                </div>
+                <div class="floating-badge badge-3">
+                    <i class="fas fa-brain"></i>
+                    <span>ML Enthusiast</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="title-number">01.</span> About Me
+            </h2>
+            <div class="about-grid">
+                <div class="about-text reveal-up">
+                    <p>I'm a <strong>B.Tech Computer Science & Engineering</strong> student at Techno Main Salt Lake, passionate about leveraging technology to solve real-world problems. With a solid foundation in programming, machine learning, and web technologies, I strive to build impactful solutions.</p>
+                    <p>My journey includes winning the <strong>National Space Hackathon 2025</strong>, developing deep learning models for satellite imagery, and building full-stack management systems. I love turning complex challenges into elegant, efficient code.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Projects Built</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="7">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-label">Certifications</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-label">Hackathon Wins</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-details reveal-up" style="animation-delay:.15s">
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Brahmandiha, Indpur, Bankura, WB</p>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div>
+                            <h4>Education</h4>
+                            <p>B.Tech CSE (2022-2026)</p>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-language"></i></div>
+                        <div>
+                            <h4>Languages</h4>
+                            <p>Bengali, English, Hindi</p>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>pathakarpan1289@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="title-number">02.</span> Skills & Expertise
+            </h2>
+            <div class="skills-tabs reveal-up">
+                <button class="tab-btn active" data-tab="programming">Programming</button>
+                <button class="tab-btn" data-tab="frameworks">Frameworks & Libraries</button>
+                <button class="tab-btn" data-tab="web">Web Technologies</button>
+                <button class="tab-btn" data-tab="tools">Tools & Platforms</button>
+                <button class="tab-btn" data-tab="soft">Soft Skills</button>
+            </div>
+            <div class="skills-content">
+                <div class="skill-panel active" id="panel-programming">
+                    <div class="skill-grid">
+                        <div class="skill-card reveal-up" data-level="90">
+                            <div class="skill-icon"><i class="fab fa-java"></i></div>
+                            <h4>Java</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" data-level="85" style="animation-delay:.05s">
+                            <div class="skill-icon"><i class="fas fa-code"></i></div>
+                            <h4>C</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" data-level="92" style="animation-delay:.1s">
+                            <div class="skill-icon"><i class="fab fa-python"></i></div>
+                            <h4>Python</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" data-level="80" style="animation-delay:.15s">
+                            <div class="skill-icon"><i class="fas fa-database"></i></div>
+                            <h4>SQL</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-panel" id="panel-frameworks">
+                    <div class="skill-grid">
+                        <div class="skill-card reveal-up">
+                            <div class="skill-icon"><i class="fas fa-chart-bar"></i></div>
+                            <h4>Pandas</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.05s">
+                            <div class="skill-icon"><i class="fas fa-calculator"></i></div>
+                            <h4>NumPy</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.1s">
+                            <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+                            <h4>Matplotlib</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.15s">
+                            <div class="skill-icon"><i class="fas fa-robot"></i></div>
+                            <h4>Scikit-learn</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.2s">
+                            <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                            <h4>TensorFlow</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.25s">
+                            <div class="skill-icon"><i class="fas fa-chart-area"></i></div>
+                            <h4>Seaborn</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.3s">
+                            <div class="skill-icon"><i class="fas fa-eye"></i></div>
+                            <h4>OpenCV</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.35s">
+                            <div class="skill-icon"><i class="fas fa-desktop"></i></div>
+                            <h4>Streamlit</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-panel" id="panel-web">
+                    <div class="skill-grid">
+                        <div class="skill-card reveal-up">
+                            <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                            <h4>HTML</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.05s">
+                            <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                            <h4>CSS</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.1s">
+                            <div class="skill-icon"><i class="fab fa-js"></i></div>
+                            <h4>JavaScript</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.15s">
+                            <div class="skill-icon"><i class="fab fa-php"></i></div>
+                            <h4>PHP</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.2s">
+                            <div class="skill-icon"><i class="fab fa-react"></i></div>
+                            <h4>React</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-panel" id="panel-tools">
+                    <div class="skill-grid">
+                        <div class="skill-card reveal-up">
+                            <div class="skill-icon"><i class="fab fa-python"></i></div>
+                            <h4>Jupyter Notebook</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.05s">
+                            <div class="skill-icon"><i class="fab fa-google"></i></div>
+                            <h4>Google Colab</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.1s">
+                            <div class="skill-icon"><i class="fab fa-kaggle"></i></div>
+                            <h4>Kaggle</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.15s">
+                            <div class="skill-icon"><i class="fas fa-chart-pie"></i></div>
+                            <h4>Power BI</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.2s">
+                            <div class="skill-icon"><i class="fas fa-code"></i></div>
+                            <h4>VS Code</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.25s">
+                            <div class="skill-icon"><i class="fas fa-database"></i></div>
+                            <h4>MySQL</h4>
+                            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-panel" id="panel-soft">
+                    <div class="skill-grid">
+                        <div class="skill-card reveal-up">
+                            <div class="skill-icon"><i class="fas fa-lightbulb"></i></div>
+                            <h4>Problem Solving</h4>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.05s">
+                            <div class="skill-icon"><i class="fas fa-headphones"></i></div>
+                            <h4>Active Listening</h4>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.1s">
+                            <div class="skill-icon"><i class="fas fa-search"></i></div>
+                            <h4>Research & Investigation</h4>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.15s">
+                            <div class="skill-icon"><i class="fas fa-bolt"></i></div>
+                            <h4>Quick Learning</h4>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.2s">
+                            <div class="skill-icon"><i class="fas fa-rocket"></i></div>
+                            <h4>Creativity & Innovation</h4>
+                        </div>
+                        <div class="skill-card reveal-up" style="animation-delay:.25s">
+                            <div class="skill-icon"><i class="fas fa-sync-alt"></i></div>
+                            <h4>Adaptability</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="title-number">03.</span> Education
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2022 – 2026</span>
+                        <h3>B.Tech, Computer Science & Engineering</h3>
+                        <h4>Techno Main Salt Lake</h4>
+                        <div class="timeline-meta">
+                            <span class="badge-gpa">CGPA: 7.7</span>
+                            <span class="badge-status">Currently Pursuing</span>
+                        </div>
+                        <p>Core subjects: Object-Oriented Programming, Computer Networks, Operating Systems, Machine Learning, Cyber Security</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up" style="animation-delay:.15s">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2021</span>
+                        <h3>Higher Secondary (Class XII)</h3>
+                        <h4>Bankura Zilla School</h4>
+                        <div class="timeline-meta">
+                            <span class="badge-gpa">Percentage: 92%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up" style="animation-delay:.3s">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-date">2019</span>
+                        <h3>Secondary (Class X)</h3>
+                        <h4>Vivekananda Siksha Niketan High School</h4>
+                        <div class="timeline-meta">
+                            <span class="badge-gpa">Percentage: 93.6%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="title-number">04.</span> Projects
+            </h2>
+            <div class="projects-grid">
+                <a href="https://visualgorithm.gt.tc/" target="_blank" class="project-card reveal-up project-card-link" data-tilt>
+                    <div class="project-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-diagram-project"></i></div>
+                        <div class="project-links">
+                            <span class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">VisualGorithm</h3>
+                    <span class="project-year">2025 · Live Project</span>
+                    <p class="project-desc">An interactive visualization tool for computer science algorithms. Helps users understand and learn algorithms through step-by-step visual animations and interactive controls.</p>
+                    <div class="project-tags">
+                        <span>JavaScript</span><span>Algorithms</span><span>Visualization</span><span>Interactive</span>
+                    </div>
+                </a>
+                <div class="project-card reveal-up" data-tilt>
+                    <div class="project-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-satellite"></i></div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Satellite Image Segmentation</h3>
+                    <span class="project-year">Final Year Project</span>
+                    <p class="project-desc">Developed a UNet-based deep learning model for precise satellite image segmentation to identify and classify land cover features accurately.</p>
+                    <div class="project-tags">
+                        <span>Python</span><span>TensorFlow</span><span>UNet</span><span>OpenCV</span>
+                    </div>
+                </div>
+                <div class="project-card reveal-up" style="animation-delay:.1s" data-tilt>
+                    <div class="project-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-shuttle-space"></i></div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Space Cargo Management System</h3>
+                    <span class="project-year">2025</span>
+                    <p class="project-desc">Designed a Space Cargo Management System to optimize cargo storage, scheduling, tracking, and delivery using automation, database management, and predictive analytics.</p>
+                    <div class="project-tags">
+                        <span>Python</span><span>SQL</span><span>ML</span><span>Automation</span>
+                    </div>
+                </div>
+                <div class="project-card reveal-up" style="animation-delay:.2s" data-tilt>
+                    <div class="project-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-fire"></i></div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Forest Fire Detection System</h3>
+                    <span class="project-year">2024</span>
+                    <p class="project-desc">Developed a Machine Learning-based Forest Fire Detection System to predict and alert potential fire outbreaks using satellite and environmental data.</p>
+                    <div class="project-tags">
+                        <span>Python</span><span>Scikit-learn</span><span>ML</span><span>Data Analysis</span>
+                    </div>
+                </div>
+                <div class="project-card reveal-up" style="animation-delay:.3s" data-tilt>
+                    <div class="project-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-qrcode"></i></div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">QR Based Attendance System</h3>
+                    <span class="project-year">2024</span>
+                    <p class="project-desc">Developed a QR-based Attendance Management System to automate student attendance tracking, ensuring accuracy, efficiency, and real-time record management.</p>
+                    <div class="project-tags">
+                        <span>Python</span><span>QR Code</span><span>Database</span><span>Automation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="title-number">05.</span> Certifications & Achievements
+            </h2>
+            <div class="cert-grid">
+                <div class="cert-card reveal-up">
+                    <div class="cert-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="cert-content">
+                        <h3>National Space Hackathon 2025</h3>
+                        <p class="cert-issuer">Winner</p>
+                    </div>
+                    <div class="cert-badge winner">🏆 Winner</div>
+                </div>
+                <div class="cert-card reveal-up" style="animation-delay:.1s">
+                    <div class="cert-icon"><i class="fas fa-chart-bar"></i></div>
+                    <div class="cert-content">
+                        <h3>Data Visualization</h3>
+                        <p class="cert-issuer">Task on Forage by TATA</p>
+                    </div>
+                    <div class="cert-badge">✓ Certified</div>
+                </div>
+                <div class="cert-card reveal-up" style="animation-delay:.2s">
+                    <div class="cert-icon"><i class="fas fa-brain"></i></div>
+                    <div class="cert-content">
+                        <h3>Machine Learning</h3>
+                        <p class="cert-issuer">Certification (2024)</p>
+                    </div>
+                    <div class="cert-badge">✓ Certified</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal-up">
+                <span class="title-number">06.</span> Get In Touch
+            </h2>
+            <div class="contact-wrapper">
+                <div class="contact-info reveal-up">
+                    <h3>Let's work together</h3>
+                    <p>I'm currently looking for opportunities where I can contribute, learn, and grow. If you have a position, project, or idea you'd like to discuss, feel free to reach out!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:pathakarpan1289@gmail.com">pathakarpan1289@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+918617603710">+91 8617603710</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Brahmandiha, Indpur, Bankura, 722173</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form reveal-up" style="animation-delay:.15s" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="formName" placeholder=" " required>
+                        <label for="formName">Your Name</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="formEmail" placeholder=" " required>
+                        <label for="formEmail">Your Email</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="formSubject" placeholder=" ">
+                        <label for="formSubject">Subject</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="formMessage" rows="4" placeholder=" " required></textarea>
+                        <label for="formMessage">Your Message</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>AP<span class="logo-bracket">/&gt;</span>
+                </a>
+                <p>&copy; 2026 Arpan Pathak. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="mailto:pathakarpan1289@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/arpanpathak0001/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/arpan1289" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
